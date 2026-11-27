@@ -1,0 +1,34 @@
+[
+  {
+    "file": "1-deals.png",
+    "path": "#/",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "file": "2-deal.png",
+    "path": "#/deal/sony-bravia6-65",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "file": "3-tvs.png",
+    "path": "#/?cat=TVs&sort=discount",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "file": "4-deal-phone.png",
+    "path": "#/",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    }
+  }
+]
